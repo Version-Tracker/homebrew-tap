@@ -32,7 +32,11 @@ cask "version-tracker" do
     "~/Library/Caches/com.jpflorencio.VersionTracker",
     "~/Library/HTTPStorages/com.jpflorencio.VersionTracker",
     "~/Library/LaunchAgents/com.jpflorencio.VersionTracker.agent.plist",
+    "~/Library/Preferences/com.jpflorencio.VersionTracker.MenuBar.plist",
     "~/Library/Preferences/com.jpflorencio.VersionTracker.plist",
+    "~/Library/Preferences/com.jpflorencio.VersionTracker.shared.plist",
     "~/Library/Preferences/group.com.jpflorencio.VersionTracker.plist",
+    "~/Library/Saved Application State/com.jpflorencio.VersionTracker.savedState",
+    "~/Library/WebKit/com.jpflorencio.VersionTracker",
   ]
 end
