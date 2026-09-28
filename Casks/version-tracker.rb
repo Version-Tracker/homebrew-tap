@@ -1,6 +1,6 @@
 cask "version-tracker" do
-  version "1.2.3"
-  sha256 "6ebc3eec4d7a122be724030b9cea8a6ca4e3243cd3088d01afc318f2220754b0"
+  version "1.3"
+  sha256 "e5d6ef3d514d736b6fa5be9fc6edfd4041b0b2591619647c8c2d290361e92341"
 
   url "https://version-tracker.app/releases/Version-Tracker-#{version}.zip"
   name "Version Tracker"
